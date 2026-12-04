@@ -1,5 +1,5 @@
-/* MHGU Desk PWA Service Worker — v12.7 (Network-First HTML + Offline Cache Fallback) */
-const CACHE_VERSION = 'mhgu-desk-v12.7';
+/* MHGU Desk PWA Service Worker — v12.8 (Network-First HTML + Offline Cache Fallback) */
+const CACHE_VERSION = 'mhgu-desk-v12.8';
 const CORE_ASSETS = [
   './',
   './index.html',
